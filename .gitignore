@@ -1,0 +1,7 @@
+# Ignore large datasets
+data/flights_sample_3m.csv
+*.csv
+
+# Ignore large model backups
+notebooks/flight_data_SAFE_COPY.pkl
+*.pkl

@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+openmeteo-requests 
+requests-cache      
+retry_requests     
+streamlit           
+shap                
+xgboost             
